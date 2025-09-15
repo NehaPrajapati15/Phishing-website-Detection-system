@@ -47,7 +47,7 @@ This is a responsive E-commerce website using HTML, CSS, and JavaScript. The web
 <br>
 
 <br>
-<br>
+<br> 
 
 <div align="center">
   <img src="./img/about/a2.jpg">
